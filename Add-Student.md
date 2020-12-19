@@ -1,7 +1,8 @@
-Request:
-
-Method: POST
+Request: POST
 URL:http://localhost:5400/student/addStudent
+
+***
+
 Body(JSON):
 {
     "student":{
@@ -10,6 +11,8 @@ Body(JSON):
         "city":"hydrabad"
     }
 }
+
+***
 
 Response:
 {
