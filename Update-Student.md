@@ -1,9 +1,7 @@
-Request:
+Request: POST
+URL:http://localhost:5400/student/updateStudent
 
 ***
-
-Method: POST
-URL:http://localhost:5400/student/updateStudent
 BODY(JSON):
 {
     "student":{
