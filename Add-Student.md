@@ -18,7 +18,7 @@ Response:
 {
     "status": 200,
     "data": {
-        "msg": "Added Sucessfully"
+        "msg": "Added Successfully"
     }
 }
 
