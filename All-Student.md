@@ -1,4 +1,7 @@
-url: http://localhost:5400/student/allStudent
+Request: GET
+URL: http://localhost:5400/student/allStudent
+
+***
 
 Response : {
     "status": 200,
